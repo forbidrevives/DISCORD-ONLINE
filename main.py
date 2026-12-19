@@ -13,7 +13,7 @@ from aiohttp import web
 # --- Config ---
 PORT = int(os.environ.get("PORT", 10000))
 GATEWAY_URL = "wss://gateway.discord.gg/?v=10&encoding=json"
-STAGGER_SECONDS = 5
+STAGGER_SECONDS = 10
 MAX_BACKOFF_SECONDS = 300
 FATAL_CLOSE_CODES = {4004, 4010, 4011, 4013, 4014}
 
